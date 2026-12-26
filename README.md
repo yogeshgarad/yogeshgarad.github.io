@@ -65,12 +65,19 @@ npm run build
 
 The build stops if a content file is missing a required field. The tests catch empty text, broken links, repeated names and phone numbers.
 
+## Publish
+
+Push to `main`. GitHub Actions runs the tests, builds the site and publishes it. If a test or the build fails, the live site stays as it was. You can follow each run on the repository's Actions tab.
+
+You can also edit a content file on the GitHub website. Committing it to `main` publishes it the same way.
+
 ## Where things are
 
-| Path                | What it is                                               |
-| ------------------- | -------------------------------------------------------- |
-| `src/content`       | The text of the site, and its types in `content.ts`      |
-| `src/app/sections`  | One component for each section of the page               |
-| `src/app/auth-demo` | The schema-driven form in the intro                      |
-| `src/app/seo.ts`    | Title, description and link preview, added at build time |
-| `src/styles.scss`   | Colours for light and dark mode, and shared styles       |
+| Path                           | What it is                                               |
+| ------------------------------ | -------------------------------------------------------- |
+| `src/content`                  | The text of the site, and its types in `content.ts`      |
+| `src/app/sections`             | One component for each section of the page               |
+| `src/app/auth-demo`            | The schema-driven form in the intro                      |
+| `src/app/seo.ts`               | Title, description and link preview, added at build time |
+| `.github/workflows/deploy.yml` | Tests and publishes the site                             |
+| `src/styles.scss`              | Colours for light and dark mode, and shared styles       |

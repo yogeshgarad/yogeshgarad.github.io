@@ -1,0 +1,119 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #140b0e);
+  --panel: light-dark(#f4f1f1, #22151a);
+  --ink: light-dark(#1a1214, #f6eef0);
+  --muted: light-dark(#5f5357, #baa9ae);
+  --line: light-dark(#d9d1d3, #42313a);
+  --brand: light-dark(#c8003a, #8f0a32);
+  --on-brand: #ffffff;
+  --accent: light-dark(#c8003a, #ff7d9c);
+  --button: light-dark(#1a1214, #f6eef0);
+  --on-button: light-dark(#ffffff, #1a1214);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+/* Height of the sticky header, which wraps to two rows on phones */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 60px;
+
+  @media (max-width: 760px) {
+    scroll-padding-top: 104px;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    17px/1.55 'Archivo Variable',
+    Archivo,
+    system-ui,
+    sans-serif;
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+dl,
+dd {
+  margin: 0;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.1;
+  text-wrap: balance;
+}
+h1,
+h2 {
+  font-stretch: 115%;
+  font-weight: 800;
+}
+h2 {
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.band {
+  padding-block: clamp(48px, 7vw, 96px);
+  padding-inline: max(5vw, 16px, calc((100vw - 1200px) / 2));
+}
+
+/* Section heading on the left, content on the right */
+.split {
+  display: grid;
+  gap: 28px clamp(32px, 6vw, 88px);
+
+  @media (min-width: 900px) {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  }
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 22px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 650;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

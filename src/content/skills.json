@@ -1,0 +1,52 @@
+[
+  {
+    "group": "Frontend",
+    "items": [
+      "Angular",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+      "SCSS",
+      "Angular Material",
+      "Bootstrap",
+      "Tailwind CSS",
+      "Highcharts"
+    ]
+  },
+  {
+    "group": "State and data",
+    "items": ["Angular Signals", "RxJS", "Reactive forms", "REST APIs", "HttpClient", "OAuth2"]
+  },
+  {
+    "group": "Performance",
+    "items": [
+      "Lazy loading",
+      "OnPush change detection",
+      "Debounced search",
+      "Server-side pagination",
+      "MySQL query tuning"
+    ]
+  },
+  { "group": "Testing", "items": ["Jasmine", "Karma", "Vitest", "Playwright", "PHPUnit"] },
+  { "group": "Backend", "items": ["PHP", "Laravel", "MySQL"] },
+  {
+    "group": "Delivery",
+    "items": [
+      "GitHub Actions",
+      "TeamCity",
+      "Docker",
+      "Git",
+      "AWS (EC2, S3, RDS)",
+      "Google Cloud (basics)"
+    ]
+  },
+  {
+    "group": "AI-assisted development",
+    "items": ["Claude Code", "GitHub Copilot", "ChatGPT", "MCP integrations"]
+  },
+  {
+    "group": "Leadership",
+    "items": ["Code reviews", "Mentoring", "Release management", "Agile / Scrum"]
+  }
+]

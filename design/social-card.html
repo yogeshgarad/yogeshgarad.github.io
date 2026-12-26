@@ -1,0 +1,30 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Social card</title>
+<!-- Source of public/social-card.png. The README explains how to export it again. -->
+<style>
+  @font-face {
+    font-family: Archivo;
+    src: url('../node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2');
+    font-weight: 100 900;
+    font-stretch: 62% 125%;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #c8003a; color: #fff; font: 34px/1.3 Archivo; }
+  .intro { position: absolute; left: 72px; top: 120px; width: 620px; }
+  h1 { margin-bottom: 32px; font-size: 124px; font-stretch: 115%; font-weight: 800; line-height: .96; }
+  p { font-weight: 600; }
+  .site { position: absolute; left: 72px; bottom: 56px; font-size: 28px; font-weight: 500; }
+  .panel { position: absolute; left: 760px; top: 96px; width: 560px; height: 600px; padding: 40px; border-radius: 16px; background: #fff; color: #1a1214; font-size: 26px; }
+  .methods { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 36px; border: 2px solid #5f5357; border-radius: 10px; text-align: center; line-height: 68px; }
+  .methods b { background: #1a1214; color: #fff; border-radius: 7px 0 0 7px; }
+  .field { height: 72px; margin: 8px 0 32px; padding: 0 20px; border: 2px solid #5f5357; border-radius: 10px; line-height: 68px; }
+  .label { font-weight: 650; }
+</style>
+<div class="intro"><h1>Yogesh Garad</h1><p>Senior Angular Frontend Developer and Tech Lead</p></div>
+<div class="site">yogeshgarad.github.io</div>
+<div class="panel" aria-hidden="true">
+  <div class="methods"><b>Basic</b><span>API key</span><span>Bearer</span></div>
+  <div class="label">Username</div><div class="field">demo-user</div>
+  <div class="label">Password</div><div class="field">•••••••••••</div>
+</div>

@@ -1,0 +1,103 @@
+:host {
+  display: block;
+  padding: clamp(20px, 3vw, 32px);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-stretch: 100%;
+  font-weight: 750;
+}
+.note {
+  margin-block: 8px 20px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.methods {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 20px;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  overflow: hidden;
+
+  button {
+    min-height: 44px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  button + button {
+    border-left: 1px solid var(--muted);
+  }
+  button[aria-pressed='true'] {
+    background: var(--button);
+    color: var(--on-button);
+    font-weight: 650;
+  }
+  button:focus-visible {
+    outline-offset: -5px;
+  }
+}
+
+/* Room for two fields, so the panel keeps its height when the method changes */
+form {
+  min-height: 200px;
+}
+label,
+.label {
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+input {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 4px;
+  padding: 8px 12px;
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+
+  &.secret {
+    -webkit-text-security: disc;
+  }
+  &[aria-invalid='true'] {
+    border-color: var(--accent);
+  }
+}
+
+.error {
+  min-height: 26px;
+  color: var(--accent);
+  font-size: 0.9rem;
+}
+
+output {
+  display: block;
+  min-height: 72px;
+  margin-top: 4px;
+  padding: 12px;
+  border-radius: 6px;
+  background: var(--panel);
+  font:
+    15px/1.6 ui-monospace,
+    Consolas,
+    monospace;
+  overflow-wrap: anywhere;
+
+  &.invalid {
+    color: var(--muted);
+    font-family: inherit;
+  }
+}

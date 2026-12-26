@@ -1,0 +1,38 @@
+<h2>Try a schema-driven form</h2>
+<p class="note">
+  I build forms like this in Angular. Pick a method and the fields, validation and request header
+  all change. The values are samples, and nothing is sent.
+</p>
+
+<div class="methods" role="group" aria-label="Authentication method">
+  @for (item of methods; track item.id) {
+    <button type="button" [attr.aria-pressed]="item === method()" (click)="method.set(item)">
+      {{ item.label }}
+    </button>
+  }
+</div>
+
+<form [formGroup]="form()" autocomplete="off">
+  @for (field of method().fields; track method().id + field.key) {
+    @let id = 'demo-' + method().id + '-' + field.key;
+    <div class="field">
+      <label [for]="id">{{ field.label }}</label>
+      <input
+        [id]="id"
+        [formControlName]="field.key"
+        [class.secret]="field.secret"
+        type="text"
+        autocomplete="off"
+        spellcheck="false"
+        [attr.aria-invalid]="!!errors()[field.key]"
+        [attr.aria-describedby]="id + '-error'"
+      />
+      <p class="error" [id]="id + '-error'">{{ errors()[field.key] }}</p>
+    </div>
+  }
+</form>
+
+<p class="label">Request header</p>
+<output [class.invalid]="!valid()">{{
+  valid() ? header() : 'Fix the fields above to see the header.'
+}}</output>

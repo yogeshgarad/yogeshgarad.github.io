@@ -1,0 +1,21 @@
+{
+  "siteUrl": "https://yogeshgarad.github.io/",
+  "name": "Yogesh Garad",
+  "title": "Senior Angular Frontend Developer and Tech Lead",
+  "location": "Pune, India",
+  "pitch": "I build payment, analytics and integration apps in Angular for US clients, and lead the team that ships them.",
+  "about": [
+    "I have spent 8+ years building scalable, responsive web apps for banking, FinTech and SaaS clients in the US. Angular, TypeScript and RxJS are my main tools, backed by hands-on PHP and MySQL work on the APIs behind the screens.",
+    "As a tech lead I run code reviews, requirement analysis, release coordination and production root-cause analysis. I also onboard and mentor developers. I use AI tools such as Claude Code and GitHub Copilot every day, and a person reviews every change."
+  ],
+  "highlights": [
+    { "value": "8+", "label": "years building web apps" },
+    { "value": "6+", "label": "years working in Angular" },
+    { "value": "5–7", "label": "developers on the team I lead" },
+    { "value": "4", "label": "products built for US clients" }
+  ],
+  "email": "yogeshgarad17@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/yogeshgarad",
+  "resume": "resume/Yogesh_Garad_Angular_Developer_Resume.pdf",
+  "languages": ["English", "Hindi", "Marathi"]
+}

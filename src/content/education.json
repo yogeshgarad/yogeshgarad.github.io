@@ -1,0 +1,16 @@
+[
+  {
+    "degree": "MCA",
+    "full": "Master of Computer Applications",
+    "school": "Savitribai Phule Pune University",
+    "year": "2015",
+    "grade": "First Class"
+  },
+  {
+    "degree": "BCA",
+    "full": "Bachelor of Computer Applications",
+    "school": "Savitribai Phule Pune University",
+    "year": "2013",
+    "grade": "First Class"
+  }
+]

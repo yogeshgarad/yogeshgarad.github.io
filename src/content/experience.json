@@ -1,0 +1,16 @@
+[
+  {
+    "company": "Aloha Technology",
+    "role": "Senior Angular Frontend Developer (Tech Lead)",
+    "location": "Pune",
+    "start": "March 2018",
+    "end": "Present",
+    "points": [
+      "Lead delivery through code reviews, requirement analysis, release coordination and production root-cause analysis.",
+      "Lead and mentor a team of 5–7 developers, and run onboarding and knowledge-transfer sessions.",
+      "Work with US client teams across time zones in Agile / Scrum.",
+      "Contributed to the MySQL 5.7 to 8.0 upgrade of the Xpress Bill Pay platform.",
+      "Co-designed a Claude Code workflow for story documentation, onboarding and handoffs between dev, QA and code review."
+    ]
+  }
+]

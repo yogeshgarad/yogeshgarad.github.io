@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Xpress Bill Pay",
+    "domain": "Banking and FinTech",
+    "summary": "A multi-tenant online payment platform where residents pay their utility and municipal bills.",
+    "role": "Tech lead and Angular developer on the Admin and Customer portals.",
+    "work": [
+      "Built bill payment, refund, autopay and account screens with typed Angular services and reactive forms.",
+      "Added lazy-loaded modules, route guards and role-based navigation.",
+      "Delivered finance reports with CSV export, and tuned the MySQL stored procedures behind them.",
+      "Wrote Jasmine / Karma unit tests and shipped releases through GitHub Actions."
+    ],
+    "outcome": "The platform serves hundreds of US municipalities and utility providers.",
+    "tech": ["Angular", "Angular Material", "TypeScript", "RxJS", "PHP", "MySQL", "GitHub Actions"]
+  },
+  {
+    "name": "CAP-BPM Integration Studio",
+    "domain": "Workflow automation",
+    "summary": "A studio for connecting business workflows to outside APIs.",
+    "role": "Frontend developer for the Integration Studio.",
+    "work": [
+      "Built lazy-loaded Credentials, Authentication, Services and Integrations modules.",
+      "Created schema-driven reactive forms for Basic, API Key, Bearer and OAuth2 authentication.",
+      "Built a services explorer with debounced server-side search in RxJS."
+    ],
+    "outcome": "Google OAuth2 works end to end, proven with a live Google Chat integration.",
+    "tech": ["Angular", "TypeScript", "RxJS", "Reactive forms", "OAuth2"]
+  },
+  {
+    "name": "Blue Triangle",
+    "domain": "Digital experience and revenue analytics",
+    "summary": "An enterprise SaaS platform that links website and app performance to revenue for e-commerce brands.",
+    "role": "Full-stack developer on the Revenue Assurance dashboard.",
+    "work": [
+      "Built the dashboard with interactive Highcharts charts, role-based views and bulk actions.",
+      "Built the PHP and MySQL APIs behind it, including the Recommendations API."
+    ],
+    "outcome": "Users can share reports to Slack and download them in the background.",
+    "tech": ["Angular", "Highcharts", "PHP", "MySQL", "Slack OAuth"]
+  },
+  {
+    "name": "Adscend Media",
+    "domain": "Rewarded ads",
+    "summary": "A platform that rewards people for completing ad offers.",
+    "role": "Backend developer.",
+    "work": [
+      "Built PHP / Laravel APIs for ad offers, iframe offer integration and a video playlist."
+    ],
+    "tech": ["PHP", "Laravel"]
+  }
+]
